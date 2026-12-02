@@ -16,10 +16,10 @@ Available pre-commit hooks include:
 When setting up the repository, run `pre-commit install` to install the pre-commit hooks. You can also run `pre-commit run --all-files` to check all files in the repository for issues (which also setups the hooks environment).
 See [Pre-commit](https://pre-commit.com/) for more information.
 
-```{note}
+::: {note}
 The first run of the pre-commit hooks may take a bit of time to setup the environment, but subsequent runs will be faster.
-```
+:::
 
-```{tip}
+::: {tip}
 The pre-commit runs will add a `uv.lock` file to the repository. To ensure the project lockfile contains all its dependencies, it is better to create the lockfile first, and then run the pre-commit hooks.
-```
+:::

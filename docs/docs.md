@@ -3,9 +3,9 @@
 ## Build documentation with Sphinx
 To build the a documentation with Sphinx, see the [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html) for more information.
 
-```{tip}
+::: {tip}
 This template uses the `sphinx-book-theme` theme, with the `myst-nb` extension to display Jupyter notebooks.
-```
+:::
 
 To build the documentation locally, run:
 ```bash

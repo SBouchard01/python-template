@@ -24,6 +24,7 @@ dev = [
     "pytest",
     "pytest-cov",
     "crap4py",
+    "mutmut",
 ]
 docs = [
     "sphinx",
@@ -54,6 +55,12 @@ filterwarnings = [
 
 [tool.coverage.run]
 omit = []
+
+[tool.mutmut]
+mutants_dir = ".mutmut-cache"
+source_paths = [ "src/" ]
+pytest_add_cli_args_test_selection= [ "tests/" ]
+# mutate_only_covered_lines = true
 
 [tool.ty.rules]
 import-not-found = "ignore" # Ignore unresolved imports, as some dependencies may not be installed in all environments.

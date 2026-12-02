@@ -2,15 +2,15 @@
 Several workflows are included in the `.github/workflows/` directory.
 
 ## Pull request validation
-The `ci-validate.yml` workflow runs on pull requests to the `develop` branch. It runs the following checks:
+The `ci-validate.yaml` workflow runs on pull requests to the `develop` branch. It runs the following checks:
 - Linting and formatting with `ruff`
 - Type checking with `ty`
 - Test suite with `pytest` and coverage reporting
 - CRAP score check with `crap4py`
 
-Pull requests also trigger the `semantic-pr-title.yml` workflow, which checks that the pull request title follows the Conventional Commits format.
+Pull requests also trigger the `semantic-pr-title.yaml` workflow, which checks that the pull request title follows the Conventional Commits format.
 
-On each pull request with passing tests, the `test-comment.yml` workflow posts a comment with the test coverage report.
+On each pull request with passing tests, the `test-comment.yaml` workflow posts a comment with the test coverage report.
 
 ::: {note}
 :::
@@ -18,7 +18,7 @@ On each pull request with passing tests, the `test-comment.yml` workflow posts a
 ## Release workflow
 The `release-main.yml` workflow runs on push to the `main` branch. It generates a draft release with the new version number and release notes (`changelog.yml`). The draft notes can then be reviewed and published manually with a new tag.
 
-The `release-main.yml` workflow also triggers the `badges.yml` workflow, which generate badges for the README file.
+The `release-main.yaml` workflow also triggers the `badges.yaml` workflow, which generate badges for the README file.
 
 ## How to publish a release
 To trigger the release workflow, promote the `develop` branch to `main` using the following command (assuming all branches are up to date with `origin`):

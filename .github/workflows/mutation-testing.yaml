@@ -30,6 +30,6 @@ jobs:
         run: |
           mutmut export-cicd-stats
           echo '```json' >> "$GITHUB_STEP_SUMMARY"
-          cat mutants/mutmut-cicd-stats.json >> "$GITHUB_STEP_SUMMARY"
+          cat .mutmut-cache/mutmut-cicd-stats.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           mutmut results >> "$GITHUB_STEP_SUMMARY"

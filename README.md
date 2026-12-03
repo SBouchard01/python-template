@@ -5,6 +5,7 @@
 [![License](https://img.shields.io/github/license/SBouchard01/python-template?color=fab005)](LICENSE)
 [![Tests](https://github.com/SBouchard01/python-template/actions/workflows/release-main.yaml/badge.svg)](https://github.com/SBouchard01/python-template/actions/workflows/release-main.yaml)
 ![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/209001080cfb523453fffcd80ff8c145/raw/coverage-values.json)
+[![Mutation testing](https://github.com/SBouchard01/python-template/actions/workflows/mutation-testing.yaml/badge.svg?branch=main)](https://github.com/SBouchard01/python-template/actions/workflows/mutation-testing.yaml)
 ![CRAP](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/SBouchard01/209001080cfb523453fffcd80ff8c145/raw/crapscore-values.json)
 
 A GitHub repository template for Python projects, with a focus on code quality, testing, and continuous integration. It includes a pre-configured GitHub Actions workflow for running tests and generating coverage reports.

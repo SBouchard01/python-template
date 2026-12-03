@@ -13,6 +13,14 @@ This project is built with the following conventions and tools in mind:
 - [pytest](https://docs.pytest.org/en/stable/) for testing and coverage reporting
 - [Sphinx](https://www.sphinx-doc.org/en/master/) for documentation
 
+## References and credits
+This template was inspired from the [Scientific Software Development](https://sfarrens.github.io/presentations/scientific_software_development/#/) course from Samuel Farrens (@sfarrens).
+
+I was introduced to Ruff and Ty - from which the idea of this template came from - by Jean-Marc Colley (@luckyjim).
+
+The release template workflow and AI policy are inspired from the [Grimmory](https://github.com/grimmory-tools/grimmory) project.
+
+Mutation testing, and CRAP score are inspired from Uncle Bob's (@unclebob) [ub-mode](https://github.com/unclebob/ub-mode) Claude skill.
 
 ```{toctree}
 :maxdepth: 2

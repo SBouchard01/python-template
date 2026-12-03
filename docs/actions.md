@@ -47,3 +47,8 @@ The draft notes can then be reviewed and published manually.
 ::: {note}
 The bumping of the version number is done automatically by git-cliff, with breaking changes bumping the major version, new features bumping the minor version, and bug fixes bumping the patch version. The release notes are generated from the commit messages, which must follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
 :::
+
+### Publishing to PyPi
+A new tag will trigger the `release-pypi.yaml` workflow, which will build the package and publish it to PyPi. The workflow will only run on tags that match the semantic versioning format (e.g., `v1.2.3` or `1.2.3`).
+
+See [Update the PyPi publishing workflow](use.md/#update-the-pypi-publishing-workflow) for instructions on how to update the workflow with your PyPi credentials.

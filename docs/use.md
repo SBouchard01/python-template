@@ -31,6 +31,13 @@ Most of the pyproject.toml fields - such as the Ruff, Ty and Pytest settings - a
 
 **LICENSE**: Update the license file & authors with your project license. The template uses the MIT license by default.
 
+## Update the PyPi publishing workflow
+This workflow is disabled in the template to prevent accidental publishing to PyPi. To enable it, you need to [setup your project in PyPi](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#configuring-trusted-publishing), and update the workflow:
+
+1. Follow the guide in [Publishing to PyPi](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#configuring-trusted-publishing) to setup the trusted publishing environments with your PyPi account.
+2. Remove the `if: false` condition in the `publish-to-testpypi` job, which prevents the publishing steps to run
+3. replace `<package-name>` with your package name in the two publishing jobs
+
 ## Update documentation
 Delete the `docs` folder and recreate it from scratch using Sphinx. See [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html) for more information.
 

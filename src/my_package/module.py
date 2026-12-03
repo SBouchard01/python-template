@@ -5,6 +5,9 @@ def hello_world() -> str:
     """Return a greeting message."""
     return "Hello, World!"
 
+def power(a: float, b: float) -> float:
+    """Return the result of raising a to the power of b."""
+    return a ** b # Fails a bad mutation testing
 
 def uncovered_function(x: int) -> int: # Mismatched return type flagged by ty
     """Uncovered by tests, and with mismatched return type."""

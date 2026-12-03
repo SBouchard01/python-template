@@ -54,6 +54,9 @@ cover/
 .metrics/
 lcov.info
 
+# mutmut
+.mutmut-cache/
+
 # Translations
 *.mo
 *.pot

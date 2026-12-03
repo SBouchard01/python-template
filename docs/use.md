@@ -25,18 +25,18 @@ You need to update the template with your project information. This includes:
 - `name`: the name of your package
 - Add the commented-out sections (dependencies, authors, URLs, etc.)
 
-```{tip}
+::: {tip}
 Most of the pyproject.toml fields - such as the Ruff, Ty and Pytest settings - are already set up.
-```
+:::
 
 **LICENSE**: Update the license file & authors with your project license. The template uses the MIT license by default.
 
 ## Update documentation
 Delete the `docs` folder and recreate it from scratch using Sphinx. See [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html) for more information.
 
-```{tip}
+::: {tip}
 It is easier to recreate the documentation from scratch than to update the existing one, but feel free to take inspiration from the existing documentation of the template.
-```
+:::
 
 ## Create an initial release
 The release workflow works by comparing release versions, and fails if none is found. You need to create an initial release manually to set the first version number at `0.0.0`.
@@ -61,9 +61,9 @@ On the `main` branch, enable the following ruleset (except for Maintain and admi
 - Require linear history (no merge commits)
 - Block force pushes
 
-```{tip}
+::: {tip}
 We recommend setting the `develop` branch as the default branch, as this is the branch pull requests will default to.
-```
+:::
 
 ## References:
 - Dynamic badges with GIST: [link](https://github.com/Schneegans/dynamic-badges-action)

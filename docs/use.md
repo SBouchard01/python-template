@@ -41,6 +41,10 @@ It is easier to recreate the documentation from scratch than to update the exist
 ## Create an initial release
 The release workflow works by comparing release versions, and fails if none is found. You need to create an initial release manually to set the first version number at `0.0.0`.
 
+::: {caution}
+There are two conventional versioning formats: `vX.Y.Z` and `X.Y.Z`. The release workflow is compatible with both formats, but the initial release must match the format you want to use for future releases. We recommend to *not* mix the two formats in the same repository, as this can lead to errors in the release and publishing workflows.
+:::
+
 ## Protect the branches
 [Branch protection rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule) do not carry over to the new repository. You will need to set them up manually.
 

@@ -11,3 +11,8 @@ git clone https://github.com/<user>/<package-name>.git
 cd <package-name>
 pip install .
 ```
+
+## Building choices
+This project uses `setuptools` as the build backend, as `uv_build` (which is also compatible with this template) is not yet compatible with dynamic versioning from the VCS (git tags).
+
+Pure Python projects can be installed with the `uv` package manager, but projects with non-Python binary dependencies (e.g., C/C++ libraries) may require a more complex build system. To allow these projects to build without having to change the CI/CD pipelines, we build the project with `pip` in those workflows (mainly testing and publishing).

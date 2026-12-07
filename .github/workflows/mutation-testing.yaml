@@ -2,11 +2,6 @@ name: Mutation testing
 
 on:
   workflow_dispatch:
-    inputs:
-      ref:
-        description: "Branch, tag or SHA to test (leave empty for the selected branch)"
-        required: false
-        default: ""
 
 jobs:
   mutation-testing:
@@ -16,7 +11,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          ref: ${{ inputs.ref || github.ref }}
+          ref: ${{ github.ref }}
       - name: Set up Python
         uses: actions/setup-python@v7
         with:

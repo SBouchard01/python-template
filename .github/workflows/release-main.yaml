@@ -19,7 +19,7 @@ jobs:
       checks: write
     secrets: inherit
     with:
-      checkout_ref: ${{ github.sha }}
+      ref: ${{ github.sha }}
 
   resolve-refs:
     name: Resolve release ref

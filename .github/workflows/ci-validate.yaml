@@ -52,7 +52,7 @@ jobs:
       contents: read
       checks: write
     with:
-      checkout_ref: ${{ github.sha }}
+      ref: ${{ github.sha }}
 
   crapscore:
     name: CRAP Score

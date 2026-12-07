@@ -4,7 +4,7 @@ name: Badges creation
 on:
   workflow_call:
     inputs:
-      checkout_ref:
+      ref:
         description: The ref to check out before running tests
         required: true
         type: string
@@ -17,7 +17,7 @@ jobs:
       contents: read
       checks: write
     with:
-      checkout_ref: ${{ inputs.checkout_ref }}
+      ref: ${{ inputs.ref }}
 
   coverage-badge:
     name: Coverage Badge
@@ -51,7 +51,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
         with:
-          ref: ${{ inputs.checkout_ref }}
+          ref: ${{ inputs.ref }}
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.3.3
       - name: Download artifacts from test suite

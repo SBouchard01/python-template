@@ -32,6 +32,22 @@ on:
         description: Markdown notes generated from conventional commits
         value: ${{ jobs.compute-release-notes.outputs.release-notes }}
 
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Whether to bump the version number
+        required: false
+        type: boolean
+        default: false
+      from-ref:
+        description: Git ref (tag or commit) that marks the start of the changelog range
+        required: true
+        type: string
+      to-ref:
+        description: Git ref (tag or commit) that marks the end of the changelog range
+        required: true
+        type: string
+
 jobs:
   compute-release-notes:
     name: Compute Release Notes

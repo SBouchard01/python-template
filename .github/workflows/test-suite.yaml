@@ -8,6 +8,7 @@ on:
         description: The ref to check out before running tests
         required: true
         type: string
+  workflow_dispatch:
 
 defaults:
   run:
@@ -24,7 +25,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          ref: ${{ inputs.checkout_ref }}
+          ref: ${{ inputs.checkout_ref || github.ref }}
       - name: Set up Python
         uses: actions/setup-python@v7
         with:

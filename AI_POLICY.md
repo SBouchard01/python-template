@@ -6,7 +6,7 @@ This project has strict rules for AI usage:
 - **The human-in-the-loop must fully understand all code.** If you can't explain what your changes do and how they interact with the greater system without the aid of AI tools, do not contribute to this project.
 - **When contributing via pull requests, AI is a tool — not a substitute for understanding.** All AI-assisted code must be fully tested and verified by you before submission. If you don't have enough familiarity with the affected area of the codebase to identify what could go wrong, ask questions first.
 - **When contributing via issues and discussions, AI assistance is welcome but you must remain in the loop.** Any AI-generated content must be reviewed and edited by you before submission. AI tends toward verbosity and noise — trim it, focus it, and make sure it reflects your actual intent.
-- **No AI-generated media is allowed (art, images, videos, audio, etc.).**Text and code are the only acceptable AI-generated content, per the other rules in this policy.
+- **No AI-generated media is allowed (art, images, videos, audio, etc.).** Text and code are the only acceptable AI-generated content, per the other rules in this policy.
 - **Submissions that are clearly unreviewed AI output will be closed without further engagement.** Repeated offences will result in being blocked from the project.
 
 These rules apply equally to all contributors, whether you are a first-time contributor, regular contributor, maintainer, or core maintainer. Project roles do not exempt anyone from disclosure, review, testing, or human accountability for AI-assisted work.

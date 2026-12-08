@@ -67,6 +67,6 @@ PR titles targeting `develop` or `main` must follow the same format. Release imp
 Feature work is squash-merged into `develop`.
 
 ## Releases
-Versions follow [semantic versioning](https://semver.org/) (<major>.<minor>.<patch>).
+Versions follow [semantic versioning](https://semver.org/) (`<major>.<minor>.<patch>`).
 
 Release is done by promoting the `develop` branch to main (`git merge --ff-only develop`), which triggers a GitHub Actions workflow that builds a new tag with release notes. In the future, this will also trigger a PyPI release.

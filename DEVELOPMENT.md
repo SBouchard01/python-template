@@ -40,6 +40,15 @@ All must pass before a change is considered done (CI enforces this through GitHu
 > [CRAP scores](https://github.com/unclebob/crapper) should be below 10, [Dryer scores](https://github.com/unclebob/dryer) should be below 0.8.
 > This is not necessarily a hard limit and not enforced by CI, but it is a good guideline to keep code maintainable (CI only implements a simple CRAP score check).
 
+### Commit hooks
+The project uses [`pre-commit`](https://pre-commit.com/) to run linters and formatters before committing. Install the pre-commit hooks with:
+```bash
+pip install pre-commit
+pre-commit install
+```
+
+Once installed, `pre-commit` will automatically run the configured hooks on `git commit`, preventing the push of code that doesn't meet the project's quality standards.
+
 ---
 
 ## Branch naming

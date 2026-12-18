@@ -3,6 +3,10 @@
 ## Use the repository as a template
 See [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) for creating a new repository from this template.
 
+After creating the repository, some settings need to be updated to fit the project:
+- **Enable release immutability:** Ensure that releases cannot be modified after creation. This is important for reproducibility and traceability of the project.
+- **Allow squash merging:** Set the default commit message to "Pull request title" (as we enforce a conventional commit style for PR names, which are supposed to be single-change focused).
+
 ## Add secrets
 1. [Create a GIST](https://docs.github.com/fr/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists) with two files:
     - `crapscore-values.json`

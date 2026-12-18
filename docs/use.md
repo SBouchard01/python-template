@@ -41,7 +41,7 @@ This workflow is disabled in the template to prevent accidental publishing to Py
 1. Follow the guide in [Publishing to PyPI](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#configuring-trusted-publishing) to setup the trusted publishing environments with your PyPI account.
 2. Remove the `if: false` condition in the `publish-to-testpypi` job, which prevents the publishing steps to run
 3. Replace `<package-name>` with your package name in the two publishing jobs
-4. If not done yet, uncomment the PyPI badge in the README file, and replace `<package-name>` with your package name.
+4. If not done yet, uncomment the PyPI badges in the README file, and replace `<package-name>` with your package name.
 
 ## Update documentation
 Delete the `docs` folder and recreate it from scratch using Sphinx. See [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html) for more information.

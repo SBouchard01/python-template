@@ -3,6 +3,10 @@
 ## Use the repository as a template
 See [GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) for creating a new repository from this template.
 
+After creating the repository, some settings need to be updated to fit the project:
+- **Enable release immutability:** Ensure that releases cannot be modified after creation. This is important for reproducibility and traceability of the project.
+- **Allow squash merging:** Set the default commit message to "Pull request title" (as we enforce a conventional commit style for PR names, which are supposed to be single-change focused).
+
 ## Add secrets
 1. [Create a GIST](https://docs.github.com/fr/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists) with two files:
     - `crapscore-values.json`
@@ -31,6 +35,14 @@ Most of the pyproject.toml fields - such as the Ruff, Ty and Pytest settings - a
 
 **LICENSE**: Update the license file & authors with your project license. The template uses the MIT license by default.
 
+## Update the PyPI publishing workflow
+This workflow is disabled in the template to prevent accidental publishing to PyPI. To enable it, you need to [setup your project in PyPI](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#configuring-trusted-publishing), and update the workflow:
+
+1. Follow the guide in [Publishing to PyPI](https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#configuring-trusted-publishing) to setup the trusted publishing environments with your PyPI account.
+2. Remove the `if: false` condition in the `publish-to-testpypi` job, which prevents the publishing steps to run
+3. Replace `<package-name>` with your package name in the two publishing jobs
+4. If not done yet, uncomment the PyPI badges in the README file, and replace `<package-name>` with your package name.
+
 ## Update documentation
 Delete the `docs` folder and recreate it from scratch using Sphinx. See [Sphinx quickstart](https://www.sphinx-doc.org/en/master/usage/quickstart.html) for more information.
 
@@ -39,10 +51,10 @@ It is easier to recreate the documentation from scratch than to update the exist
 :::
 
 ## Create an initial release
-The release workflow works by comparing release versions, and fails if none is found. You need to create an initial release manually to set the first version number at `0.0.0`.
+The release workflow works by comparing release versions, and fails if none is found. You need to create an initial release manually to set the first version number at `v0.0.0`.
 
 ::: {caution}
-There are two conventional versioning formats: `vX.Y.Z` and `X.Y.Z`. The release workflow is compatible with both formats, but the initial release must match the format you want to use for future releases. We recommend to *not* mix the two formats in the same repository, as this can lead to errors in the release and publishing workflows.
+There are two conventional versioning formats: `vX.Y.Z` and `X.Y.Z`. The release workflow is compatible with both formats (and will strip the `v` prefix when needed), but the initial release will set the format to use for future releases. We recommend to *not* mix the two formats in the same repository, as this can lead to errors in the release and publishing workflows. *Note that the GitHub-recommended tag format is `vX.Y.Z`, as this is the format used by most projects.*
 :::
 
 ## Protect the branches

@@ -38,7 +38,7 @@ Pull requests are squash-merged into the `develop` branch, promoted to `main` fo
 
 ## Versioning
 
-This project uses [semantic versioning](https://semver.org/) (<major>.<minor>.<patch>).
+This project uses [semantic versioning](https://semver.org/) (`<major>.<minor>.<patch>`).
 
 ## Development Commands
 

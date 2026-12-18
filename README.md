@@ -1,7 +1,6 @@
 # python-template
 
-[![Release](https://img.shields.io/github/v/release/SBouchard01/python-template?color=818CF8&logo=github)](https://github.com/SBouchard01/python-template/releases)
-<!-- [![Python](https://img.shields.io/pypi/v/<package-name>?color=4c1&logo=pypi)](https://pypi.org/project/<package-name>/) -->
+[![Release](https://img.shields.io/github/v/release/SBouchard01/python-template?color=818CF8&logo=github)](https://github.com/SBouchard01/python-template/releases)<!-- [![Python](https://img.shields.io/pypi/v/<package-name>?color=4c1&logo=pypi)](https://pypi.org/project/<package-name>/) -->
 [![License](https://img.shields.io/github/license/SBouchard01/python-template?color=fab005)](LICENSE)
 [![Tests](https://github.com/SBouchard01/python-template/actions/workflows/release-main.yaml/badge.svg)](https://github.com/SBouchard01/python-template/actions/workflows/release-main.yaml)
 [![Mutation testing](https://github.com/SBouchard01/python-template/actions/workflows/mutation-testing.yaml/badge.svg?branch=main)](https://github.com/SBouchard01/python-template/actions/workflows/mutation-testing.yaml)
